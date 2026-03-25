@@ -1,0 +1,276 @@
+---
+import '../styles/global.css';
+---
+
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>ontheboard - Onboarding as a System</title>
+		<meta name="description" content="온보딩을 사람의 기억이 아니라 구조로 만듭니다. 명시적이고, 재현 가능하며, 시스템으로 작동하는 온보딩 플랫폼." />
+	</head>
+	<body class="antialiased bg-black">
+		<!-- Hero Section -->
+		<section class="min-h-screen flex items-center justify-center bg-gradient-to-br from-black via-zinc-950 to-black relative overflow-hidden">
+			<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,107,53,0.15),transparent_50%)]"></div>
+			<div class="absolute inset-0 bg-[linear-gradient(to_right,rgba(255,107,53,0.1)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,107,53,0.1)_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
+			<div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+				<h1 class="text-7xl font-bold mb-6 bg-gradient-to-r from-orange-500 via-orange-400 to-orange-500 bg-clip-text text-transparent animate-pulse">
+					ontheboard
+				</h1>
+				<p class="text-3xl text-orange-400 mb-4 font-bold tracking-wide">
+					Onboarding as a System
+				</p>
+				<p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto leading-relaxed">
+					온보딩을 사람의 기억이 아니라 구조로 만듭니다.<br />
+					명시적이고, 재현 가능하며, 시스템으로 작동하는 온보딩 플랫폼.
+				</p>
+				<div class="flex gap-4 justify-center">
+					<a 
+						href="mailto:contact@ontheboard.com" 
+						class="px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black rounded-lg font-bold hover:from-orange-400 hover:to-orange-500 transition-all transform hover:scale-105 shadow-lg shadow-orange-500/50"
+					>
+						문의하기
+					</a>
+					<a 
+						href="#features" 
+						class="px-8 py-4 border-2 border-orange-500 text-orange-400 rounded-lg font-bold hover:bg-orange-500 hover:text-black transition-all transform hover:scale-105 scroll-smooth"
+					>
+						자세히 보기
+					</a>
+				</div>
+			</div>
+		</section>
+
+		<!-- Problem Section -->
+		<section class="py-24 bg-zinc-950">
+			<div class="max-w-4xl mx-auto px-6">
+				<h2 class="text-4xl font-bold text-orange-400 mb-12 text-center">
+					온보딩은 왜 실패하는가?
+				</h2>
+				<div class="grid md:grid-cols-2 gap-8">
+					<div class="p-6 border border-orange-500/30 rounded-lg bg-black/50 hover:border-orange-500 transition-all hover:shadow-lg hover:shadow-orange-500/20">
+						<h3 class="text-xl font-semibold text-orange-300 mb-3">
+							무엇을 해야 하는지 명확하지 않다
+						</h3>
+						<p class="text-gray-400">
+							기대치가 암묵적이고, 우선순위가 불명확하며, 시간축으로 정리되어 있지 않습니다.
+						</p>
+					</div>
+					<div class="p-6 border border-orange-500/30 rounded-lg bg-black/50 hover:border-orange-500 transition-all hover:shadow-lg hover:shadow-orange-500/20">
+						<h3 class="text-xl font-semibold text-orange-300 mb-3">
+							사람의 기억에 의존한다
+						</h3>
+						<p class="text-gray-400">
+							온보딩이 문서가 아니라 사람에게 묶여 있고, 품질이 개인 역량에 따라 불균등합니다.
+						</p>
+					</div>
+					<div class="p-6 border border-orange-500/30 rounded-lg bg-black/50 hover:border-orange-500 transition-all hover:shadow-lg hover:shadow-orange-500/20">
+						<h3 class="text-xl font-semibold text-orange-300 mb-3">
+							피드백 루프가 없다
+						</h3>
+						<p class="text-gray-400">
+							체크는 하지만 의미 있는 피드백으로 이어지지 않고, 개선이 누적되지 않습니다.
+						</p>
+					</div>
+					<div class="p-6 border border-orange-500/30 rounded-lg bg-black/50 hover:border-orange-500 transition-all hover:shadow-lg hover:shadow-orange-500/20">
+						<h3 class="text-xl font-semibold text-orange-300 mb-3">
+							실패가 개인 문제로 귀결된다
+						</h3>
+						<p class="text-gray-400">
+							구조적 원인을 추적할 수 없고, 시스템 개선으로 이어지지 않습니다.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Features Section -->
+		<section id="features" class="py-24 bg-black">
+			<div class="max-w-4xl mx-auto px-6">
+				<h2 class="text-4xl font-bold text-orange-400 mb-12 text-center">
+					ontheboard가 만드는 것
+				</h2>
+				<div class="space-y-12">
+					<div class="p-6 border-l-4 border-orange-500 bg-zinc-950/50 rounded-r-lg">
+						<h3 class="text-2xl font-semibold text-orange-300 mb-4">
+							시간 기반 온보딩 구조
+						</h3>
+						<p class="text-gray-300 text-lg">
+							Day 1 / Week 1 / Month 1 단위로 설계된 명시적 일정. 온보딩은 콘텐츠가 아니라 시간 설계 문제입니다.
+						</p>
+					</div>
+					<div class="p-6 border-l-4 border-orange-500 bg-zinc-950/50 rounded-r-lg">
+						<h3 class="text-2xl font-semibold text-orange-300 mb-4">
+							행동 가능한 이벤트
+						</h3>
+						<p class="text-gray-300 text-lg">
+							읽기·보기·하기·확인하기가 분리된 단위 작업. 퀴즈, 미팅, 체크인이 자동으로 스케줄링됩니다.
+						</p>
+					</div>
+					<div class="p-6 border-l-4 border-orange-500 bg-zinc-950/50 rounded-r-lg">
+						<h3 class="text-2xl font-semibold text-orange-300 mb-4">
+							명시적 기대치
+						</h3>
+						<p class="text-gray-300 text-lg">
+							"알면 좋은 것"이 아니라 "이 시점에 기대되는 상태"를 명확히 전달합니다.
+						</p>
+					</div>
+					<div class="p-6 border-l-4 border-orange-500 bg-zinc-950/50 rounded-r-lg">
+						<h3 class="text-2xl font-semibold text-orange-300 mb-4">
+							피드백 루프
+						</h3>
+						<p class="text-gray-300 text-lg">
+							완료 여부가 아니라 이해·적응 상태를 되묻는 구조. 온보딩 결과가 다음 설계에 반영됩니다.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Key Features Section -->
+		<section class="py-24 bg-black">
+			<div class="max-w-4xl mx-auto px-6">
+				<h2 class="text-4xl font-bold text-orange-400 mb-12 text-center">
+					주요 기능
+				</h2>
+				<div class="grid md:grid-cols-2 gap-8">
+					<div class="p-6 bg-zinc-950 border border-orange-500/30 rounded-lg hover:border-orange-500 hover:shadow-lg hover:shadow-orange-500/10 transition-all">
+						<div class="text-3xl mb-4">📅</div>
+						<h3 class="text-xl font-bold text-orange-300 mb-3">
+							시간 기반 스케줄 관리
+						</h3>
+						<p class="text-gray-400">
+							Day 1, Week 1, Month 1 단위로 온보딩 일정을 설계하고 관리합니다. 각 시점마다 기대되는 상태와 해야 할 일을 명확하게 정의합니다.
+						</p>
+					</div>
+					<div class="p-6 bg-zinc-950 border border-orange-500/30 rounded-lg hover:border-orange-500 hover:shadow-lg hover:shadow-orange-500/10 transition-all">
+						<div class="text-3xl mb-4">📋</div>
+						<h3 class="text-xl font-bold text-orange-300 mb-3">
+							행동 가능한 이벤트 시스템
+						</h3>
+						<p class="text-gray-400">
+							읽기·보기·하기·확인하기가 분리된 단위 작업. 문서 읽기, 미팅 참여, 퀴즈 응답 등 모든 활동을 추적합니다.
+						</p>
+					</div>
+					<div class="p-6 bg-zinc-950 border border-orange-500/30 rounded-lg hover:border-orange-500 hover:shadow-lg hover:shadow-orange-500/10 transition-all">
+						<div class="text-3xl mb-4">✅</div>
+						<h3 class="text-xl font-bold text-orange-300 mb-3">
+							인터랙티브 퀴즈
+						</h3>
+						<p class="text-gray-400">
+							이해도를 확인하는 질문과 피드백. 완료 여부가 아니라 실제 이해 상태를 되묻고 기록합니다.
+						</p>
+					</div>
+					<div class="p-6 bg-zinc-950 border border-orange-500/30 rounded-lg hover:border-orange-500 hover:shadow-lg hover:shadow-orange-500/10 transition-all">
+						<div class="text-3xl mb-4">📊</div>
+						<h3 class="text-xl font-bold text-orange-300 mb-3">
+							실시간 진행 상황 추적
+						</h3>
+						<p class="text-gray-400">
+							개인별/팀별 온보딩 진행 상황을 실시간으로 확인. 병목 지점과 개선이 필요한 부분을 즉시 파악합니다.
+						</p>
+					</div>
+					<div class="p-6 bg-zinc-950 border border-orange-500/30 rounded-lg hover:border-orange-500 hover:shadow-lg hover:shadow-orange-500/10 transition-all">
+						<div class="text-3xl mb-4">🔔</div>
+						<h3 class="text-xl font-bold text-orange-300 mb-3">
+							자동 알림 시스템
+						</h3>
+						<p class="text-gray-400">
+							Slack 연동으로 일정 리마인더와 완료 알림을 자동 발송. 놓치는 일정 없이 체계적으로 진행합니다.
+						</p>
+					</div>
+					<div class="p-6 bg-zinc-950 border border-orange-500/30 rounded-lg hover:border-orange-500 hover:shadow-lg hover:shadow-orange-500/10 transition-all">
+						<div class="text-3xl mb-4">👥</div>
+						<h3 class="text-xl font-bold text-orange-300 mb-3">
+							역할 기반 권한 관리
+						</h3>
+						<p class="text-gray-400">
+							관리자·담당자·신입사원 역할 구분. 각 역할에 맞는 뷰와 권한으로 효율적인 협업을 지원합니다.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Principles Section -->
+		<section class="py-24 bg-zinc-950">
+			<div class="max-w-4xl mx-auto px-6">
+				<h2 class="text-4xl font-bold text-orange-400 mb-12 text-center">
+					설계 원칙
+				</h2>
+				<div class="space-y-6">
+					<div class="p-6 bg-black/50 border border-orange-500/20 rounded-lg hover:border-orange-500/50 transition-all">
+						<h3 class="text-xl font-semibold text-orange-300 mb-2">
+							Structure over Explanation
+						</h3>
+						<p class="text-gray-400">
+							설명보다 구조를 우선합니다. "잘 설명하면 된다"는 가정을 버립니다.
+						</p>
+					</div>
+					<div class="p-6 bg-black/50 border border-orange-500/20 rounded-lg hover:border-orange-500/50 transition-all">
+						<h3 class="text-xl font-semibold text-orange-300 mb-2">
+							Time is the Primary Axis
+						</h3>
+						<p class="text-gray-400">
+							온보딩은 콘텐츠가 아니라 시간 설계 문제입니다.
+						</p>
+					</div>
+					<div class="p-6 bg-black/50 border border-orange-500/20 rounded-lg hover:border-orange-500/50 transition-all">
+						<h3 class="text-xl font-semibold text-orange-300 mb-2">
+							Explicit Expectations
+						</h3>
+						<p class="text-gray-400">
+							기대는 추측 대상이 아니라 명시 대상입니다.
+						</p>
+					</div>
+					<div class="p-6 bg-black/50 border border-orange-500/20 rounded-lg hover:border-orange-500/50 transition-all">
+						<h3 class="text-xl font-semibold text-orange-300 mb-2">
+							Feedback as a Loop, not an Event
+						</h3>
+						<p class="text-gray-400">
+							피드백은 회고가 아니라 시스템 루프입니다.
+						</p>
+					</div>
+					<div class="p-6 bg-black/50 border border-orange-500/20 rounded-lg hover:border-orange-500/50 transition-all">
+						<h3 class="text-xl font-semibold text-orange-300 mb-2">
+							System Blame, not Human Blame
+						</h3>
+						<p class="text-gray-400">
+							문제가 발생하면 사람보다 구조를 먼저 의심합니다.
+						</p>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- CTA Section -->
+		<section class="py-24 bg-gradient-to-b from-black to-zinc-950 text-white relative overflow-hidden">
+			<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,107,53,0.2),transparent_70%)]" ></div>
+			<div class="max-w-4xl mx-auto px-6 text-center relative z-10">
+				<h2 class="text-4xl font-bold text-orange-400 mb-6">
+					온보딩을 시스템으로 만드세요
+				</h2>
+				<p class="text-xl text-gray-300 mb-12">
+					빠뜨리지 않고, 반복 가능하며, 개선되는 온보딩
+				</p>
+				<a 
+					href="mailto:contact@ontheboard.com" 
+					class="inline-block px-8 py-4 bg-gradient-to-r from-orange-500 to-orange-600 text-black rounded-lg font-bold hover:from-orange-400 hover:to-orange-500 transition-all transform hover:scale-105 shadow-lg shadow-orange-500/50"
+				>
+					지금 문의하기
+				</a>
+			</div>
+		</section>
+
+		<!-- Footer -->
+		<footer class="py-12 bg-black border-t border-orange-500/20">
+			<div class="max-w-4xl mx-auto px-6 text-center">
+				<p class="text-gray-500">© 2026 ontheboard. Onboarding as a System.</p>
+			</div>
+		</footer>
+	</body>
+</html>

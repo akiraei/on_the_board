@@ -1,0 +1,27 @@
+{
+  "name": "@ontheboard/types",
+  "version": "1.0.0",
+  "description": "Shared TypeScript types for OnTheBoard",
+  "type": "module",
+  "main": "./constants.ts",
+  "types": "./constants.ts",
+  "exports": {
+    ".": "./models.ts",
+    "./constants": "./constants.ts",
+    "./models": "./models.ts",
+    "./api": "./api.ts"
+  },
+  "scripts": {
+    "lint": "echo 'No lint configured for types'",
+    "format": "prettier --write '**/*.ts'"
+  },
+  "keywords": [
+    "types",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "prettier": "^3.1.1"
+  }
+}

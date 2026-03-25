@@ -1,0 +1,29 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.dev
+.env.production
+.env*
+*.log
+.DS_Store
+coverage/
+.vscode/
+
+# Next.js
+.next/
+out/
+
+# SSL certificates from Let's Encrypt
+certbot/
+
+# Production build artifacts
+frontend-build/
+
+# Database backups
+backups/
+
+# Docker volumes (if created locally)
+postgres-data/
+redis-data/
+backend/.env
